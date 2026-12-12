@@ -9,8 +9,7 @@ The code was written between 2023 and 2026 and uploaded to GitHub in December 20
 | Folder | What is inside |
 | --- | --- |
 | `matura/` | Solutions to past matura exam tasks (basic and extended level): text processing, number analysis, image analysis, signals |
-| `algorithms/` | Sieve of Eratosthenes, Euclid's algorithm (GCD/LCM), Horner's method, number base conversion, recursion, Caesar cipher, prime factors |
-| `exercises/` | Smaller programs: number guessing game, list functions, text analysis, password and binary string tasks |
+| `algorithms-and-exercises/` | Sieve of Eratosthenes, Euclid's algorithm (GCD/LCM), Horner's method, number base conversion, recursion, Caesar cipher, prime factors, Smaller programs: number guessing game, list functions, text analysis, password and binary string tasks |
 
 ## How to run
 
